@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://thesilence.us/author#author",
+      "name": "A T M Haidar Khan",
+      "url": "https://thesilence.us/author",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0004-8726-0928"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ISNI",
+          "value": "0000 0005 3161 8441"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Open Library",
+          "value": "OL16606724A"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://thesilence.us/the-book#work",
+      "name": "The Silence Between Two Heartbeats",
+      "author": {
+        "@id": "https://thesilence.us/author#author"
+      },
+      "datePublished": "2026",
+      "url": "https://thesilence.us/the-book",
+      "genre": [
+        "Memoir",
+        "Narrative nonfiction"
+      ],
+      "keywords": [
+        "Narrative medicine",
+        "Medical humanities",
+        "Health humanities",
+        "Family caregiving"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Open Library work",
+        "value": "OL46018821W"
+      }
+    },
+    {
+      "@type": "Periodical",
+      "name": "Beyond the Heartbeats",
+      "url": "https://magazine.thesilence.us/",
+      "editor": {
+        "@id": "https://thesilence.us/author#author"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "urn:isbn:9798182559195",
+      "name": "The Silence Between Two Heartbeats",
+      "isbn": "9798182559195",
+      "exampleOfWork": {
+        "@id": "https://thesilence.us/the-book#work"
+      },
+      "bookFormat": "https://schema.org/Hardcover",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Barnes & Noble Press"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "urn:isbn:9798190278095",
+      "name": "The Silence Between Two Heartbeats",
+      "isbn": "9798190278095",
+      "exampleOfWork": {
+        "@id": "https://thesilence.us/the-book#work"
+      },
+      "bookFormat": "https://schema.org/Hardcover"
+    },
+    {
+      "@type": "Book",
+      "@id": "urn:isbn:9798194716166",
+      "name": "The Silence Between Two Heartbeats",
+      "isbn": "9798194716166",
+      "exampleOfWork": {
+        "@id": "https://thesilence.us/the-book#work"
+      },
+      "bookFormat": "https://schema.org/Paperback"
+    },
+    {
+      "@type": "Book",
+      "@id": "urn:isbn:9798168283922",
+      "name": "The Silence Between Two Heartbeats",
+      "isbn": "9798168283922",
+      "exampleOfWork": {
+        "@id": "https://thesilence.us/the-book#work"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Silence Publication"
+      }
+    }
+  ]
+}
